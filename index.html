@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>XAUUSD 2022: 3 วันแย่สุด vs 3 วันดีสุด (TR-6, PB-1, BX-5, MR-3)</title>
+<style>
+  body { font-family: "Segoe UI", Tahoma, sans-serif; margin: 12px 16px; color: #1d2330; background: #fafbfc; }
+  h1 { font-size: 20px; margin: 0 0 4px; }
+  .sub { color: #5b6475; font-size: 13px; margin-bottom: 8px; line-height: 1.5; max-width: 1200px; }
+  table.sum { border-collapse: collapse; font-size: 13px; margin: 6px 0 10px; background: #fff; }
+  table.sum td, table.sum th { border: 1px solid #d6dae2; padding: 3px 9px; text-align: right; white-space: nowrap; }
+  table.sum th { background: #eef1f5; }
+  table.sum td.l, table.sum th.l { text-align: left; }
+  tr.row { cursor: pointer; } tr.row:hover { background: #f3f6fb; } tr.row.sel { background: #fff6d6; }
+  .neg { color: #c0392b; } .pos { color: #1e8449; } .zero { color: #5b6475; }
+  .n { color: #7a8394; font-size: 12px; }
+  .tag { display: inline-block; border-radius: 3px; padding: 0 6px; font-size: 12px; color: #fff; }
+  .tag.worst { background: #c0392b; } .tag.best { background: #1e8449; }
+  .tabs { display: flex; gap: 6px; flex-wrap: wrap; margin: 8px 0 6px; }
+  .tab { font: inherit; font-size: 13px; border: 1px solid #c3c9d4; background: #fff; border-radius: 5px; padding: 4px 10px; cursor: pointer; }
+  .tab.worst { border-left: 4px solid #c0392b; } .tab.best { border-left: 4px solid #1e8449; }
+  .tab.sel { background: #1d2330; color: #fff; } .tab.sel .pos, .tab.sel .neg, .tab.sel .zero { color: #fff; }
+  .note { font-size: 12px; color: #5b6475; margin: 2px 0; }
+  #frame { width: 100%; height: calc(100vh - 40px); min-height: 900px; border: 1px solid #d6dae2; background: #fff; display: block; }
+</style>
+</head>
+<body>
+<h1>XAUUSD 2022: 3 วันแย่สุด vs 3 วันดีสุด (TR-6, PB-1, BX-5, MR-3)</h1>
+<div class="sub">
+  Exness XAUUSD 2022 · spread 0.20 + TR-6 cost filter · TR-6 MAIN, PB-1 v0, BX-5 (c), MR-3 (c) · R ของ BX-5/MR-3 นับเป็น cross (n = จำนวน cross).<br>
+  <b>กฎการเลือก:</b> จัดอันดับสัปดาห์ (จันทร์–ศุกร์) ของปี 2022 ตาม sum R ของ 4 กลยุทธ์ ·
+  <b>วันแย่สุด</b> = 3 สัปดาห์ที่ sum R ติดลบมากที่สุดและติดลบทั้ง 4 กลยุทธ์ แล้วเลือกวันที่ sum R ต่ำสุดในสัปดาห์ ·
+  <b>วันดีสุด</b> = 3 สัปดาห์ที่ sum R สูงสุด แล้วเลือกวันที่ sum R สูงสุดในสัปดาห์.<br>
+  หมายเหตุ: ปี 2022 มีเพียง 2 สัปดาห์ที่บวกทั้ง 4 กลยุทธ์ (2022-07-18, 2022-03-14) — สัปดาห์ดีสุดอันดับ 3
+  (2022-02-07, +21.29R) มี MR-3 ติดลบเล็กน้อย (-0.50R).
+  band flips = จำนวนครั้งที่ band (a) SMA5−SMA20 บน M5 เปลี่ยนฝั่งในวันนั้น (ค่ามัธยฐานทั้งปี 18/วัน).
+</div>
+<table class="sum">
+<tr><th class="l">กลุ่ม</th><th class="l">วันที่</th><th class="l">วัน</th><th class="l">สัปดาห์ (จันทร์)</th><th>week sum R</th><th>day sum R</th>
+<th>TR-6 R (n)</th><th>PB-1 R (n)</th><th>BX-5 R (n)</th><th>MR-3 R (n)</th><th>band flips</th><th></th></tr>
+<tr class="row worst" data-day="2022-04-07" tabindex="0"><td><span class="tag worst">แย่สุด #1</span></td><td class="l"><b>2022-04-07</b></td><td class="l">Thu (พฤหัสฯ)</td><td class="l" title="TR-6 -1.19 · PB-1 -8.53 · BX-5 -13.00 · MR-3 -11.38">2022-04-04</td><td class="neg">-34.10</td><td class="neg"><b>-12.02</b></td><td class="neg">-2.26 <span class="n">(5)</span></td><td class="neg">-3.00 <span class="n">(7)</span></td><td class="neg">-6.75 <span class="n">(10)</span></td><td class="zero">+0.00 <span class="n">(5)</span></td><td>20</td><td><a href="./day_2022-04-07_v2.html" target="_blank" rel="noopener">เปิดเต็มหน้า</a></td></tr>
+<tr class="row worst" data-day="2022-05-11" tabindex="0"><td><span class="tag worst">แย่สุด #2</span></td><td class="l"><b>2022-05-11</b></td><td class="l">Wed (พุธ)</td><td class="l" title="TR-6 -4.15 · PB-1 -8.84 · BX-5 -8.38 · MR-3 -5.00">2022-05-09</td><td class="neg">-26.36</td><td class="neg"><b>-15.87</b></td><td class="neg">-2.29 <span class="n">(4)</span></td><td class="neg">-5.84 <span class="n">(8)</span></td><td class="neg">-5.75 <span class="n">(9)</span></td><td class="neg">-2.00 <span class="n">(2)</span></td><td>24</td><td><a href="./day_2022-05-11_v2.html" target="_blank" rel="noopener">เปิดเต็มหน้า</a></td></tr>
+<tr class="row worst" data-day="2022-07-15" tabindex="0"><td><span class="tag worst">แย่สุด #3</span></td><td class="l"><b>2022-07-15</b></td><td class="l">Fri (ศุกร์)</td><td class="l" title="TR-6 -1.14 · PB-1 -7.04 · BX-5 -11.88 · MR-3 -4.75">2022-07-11</td><td class="neg">-24.81</td><td class="neg"><b>-18.38</b></td><td class="neg">-4.00 <span class="n">(4)</span></td><td class="neg">-7.00 <span class="n">(7)</span></td><td class="neg">-3.38 <span class="n">(11)</span></td><td class="neg">-4.00 <span class="n">(5)</span></td><td>24</td><td><a href="./day_2022-07-15_v2.html" target="_blank" rel="noopener">เปิดเต็มหน้า</a></td></tr>
+<tr class="row best" data-day="2022-07-21" tabindex="0"><td><span class="tag best">ดีสุด #1</span></td><td class="l"><b>2022-07-21</b></td><td class="l">Thu (พฤหัสฯ)</td><td class="l" title="TR-6 +7.18 · PB-1 +13.80 · BX-5 +7.75 · MR-3 +1.92">2022-07-18</td><td class="pos">+30.65</td><td class="pos"><b>+14.03</b></td><td class="pos">+2.03 <span class="n">(5)</span></td><td class="pos">+11.00 <span class="n">(5)</span></td><td class="pos">+1.00 <span class="n">(9)</span></td><td class="zero">+0.00 <span class="n">(0)</span></td><td>17</td><td><a href="./day_2022-07-21_v2.html" target="_blank" rel="noopener">เปิดเต็มหน้า</a></td></tr>
+<tr class="row best" data-day="2022-03-17" tabindex="0"><td><span class="tag best">ดีสุด #2</span></td><td class="l"><b>2022-03-17</b></td><td class="l">Thu (พฤหัสฯ)</td><td class="l" title="TR-6 +10.30 · PB-1 +12.00 · BX-5 +1.50 · MR-3 +3.00">2022-03-14</td><td class="pos">+26.80</td><td class="pos"><b>+11.25</b></td><td class="pos">+1.62 <span class="n">(4)</span></td><td class="pos">+6.00 <span class="n">(6)</span></td><td class="pos">+1.38 <span class="n">(4)</span></td><td class="pos">+2.25 <span class="n">(2)</span></td><td>15</td><td><a href="./day_2022-03-17_v2.html" target="_blank" rel="noopener">เปิดเต็มหน้า</a></td></tr>
+<tr class="row best" data-day="2022-02-11" tabindex="0"><td><span class="tag best">ดีสุด #3</span></td><td class="l"><b>2022-02-11</b></td><td class="l">Fri (ศุกร์)</td><td class="l" title="TR-6 +7.54 · PB-1 +12.00 · BX-5 +2.25 · MR-3 -0.50">2022-02-07</td><td class="pos">+21.29</td><td class="pos"><b>+16.42</b></td><td class="pos">+8.54 <span class="n">(3)</span></td><td class="pos">+6.00 <span class="n">(2)</span></td><td class="neg">-0.13 <span class="n">(2)</span></td><td class="pos">+2.00 <span class="n">(1)</span></td><td>20</td><td><a href="./day_2022-02-11_v2.html" target="_blank" rel="noopener">เปิดเต็มหน้า</a></td></tr>
+</table>
+<div class="note">คลิกแถวหรือปุ่มด้านล่างเพื่อเปิดกราฟของวันนั้นในหน้านี้ · ชี้ที่ช่องสัปดาห์เพื่อดู R รายกลยุทธ์ของทั้งสัปดาห์</div>
+<div class="tabs" id="tabs"><button type="button" class="tab worst" data-day="2022-04-07">แย่สุด #1 · 2022-04-07 <span class="neg">-12.02R</span></button><button type="button" class="tab worst" data-day="2022-05-11">แย่สุด #2 · 2022-05-11 <span class="neg">-15.87R</span></button><button type="button" class="tab worst" data-day="2022-07-15">แย่สุด #3 · 2022-07-15 <span class="neg">-18.38R</span></button><button type="button" class="tab best" data-day="2022-07-21">ดีสุด #1 · 2022-07-21 <span class="pos">+14.03R</span></button><button type="button" class="tab best" data-day="2022-03-17">ดีสุด #2 · 2022-03-17 <span class="pos">+11.25R</span></button><button type="button" class="tab best" data-day="2022-02-11">ดีสุด #3 · 2022-02-11 <span class="pos">+16.42R</span></button></div>
+<iframe id="frame" title="day chart" src="./day_2022-04-07_v2.html"></iframe>
+<script>
+(function () {
+  const DAYS = ["2022-04-07", "2022-05-11", "2022-07-15", "2022-07-21", "2022-03-17", "2022-02-11"];
+  const frame = document.getElementById("frame");
+  function show(day, push) {
+    if (DAYS.indexOf(day) < 0) day = DAYS[0];
+    const src = "./day_" + day + "_v2.html";
+    if (frame.getAttribute("src") !== src) frame.setAttribute("src", src);
+    document.querySelectorAll("[data-day]").forEach(function (el) {
+      el.classList.toggle("sel", el.getAttribute("data-day") === day);
+    });
+    if (push && location.hash !== "#" + day) history.replaceState(null, "", "#" + day);
+  }
+  document.querySelectorAll("[data-day]").forEach(function (el) {
+    el.addEventListener("click", function (ev) {
+      if (ev.target.tagName === "A") return;
+      show(el.getAttribute("data-day"), true);
+      frame.scrollIntoView({ behavior: "smooth", block: "start" });
+    });
+    el.addEventListener("keydown", function (ev) { if (ev.key === "Enter") el.click(); });
+  });
+  window.addEventListener("hashchange", function () { show(location.hash.slice(1), false); });
+  show(location.hash.slice(1), false);
+})();
+</script>
+</body>
+</html>
