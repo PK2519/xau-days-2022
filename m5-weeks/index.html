@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>XAUUSD 2022 รายสัปดาห์: TR-5 C-ONLY และ TR-7 (v8)</title>
+<style>
+  body { font-family: "Segoe UI", Tahoma, sans-serif; margin: 12px 16px; color: #1d2330; background: #fafbfc; }
+  h1 { font-size: 20px; margin: 0 0 4px; }
+  .sub { color: #5b6475; font-size: 13px; margin-bottom: 8px; line-height: 1.5; max-width: 1200px; }
+  table.sum { border-collapse: collapse; font-size: 13px; margin: 6px 0 10px; background: #fff; }
+  table.sum td, table.sum th { border: 1px solid #d6dae2; padding: 3px 9px; text-align: right; white-space: nowrap; }
+  table.sum th { background: #eef1f5; }
+  table.sum td.l, table.sum th.l { text-align: left; }
+  tr.row { cursor: pointer; } tr.row:hover { background: #f3f6fb; } tr.row.sel { background: #fff6d6; }
+  .neg { color: #c0392b; } .pos { color: #1e8449; } .zero { color: #5b6475; }
+  .n { color: #7a8394; font-size: 12px; }
+  .tabs { display: flex; gap: 6px; flex-wrap: wrap; margin: 8px 0 6px; }
+  .tab { font: inherit; font-size: 13px; border: 1px solid #c3c9d4; background: #fff; border-radius: 5px; padding: 4px 10px; cursor: pointer; }
+  .tab.sel { background: #1d2330; color: #fff; }
+  .note { font-size: 12px; color: #5b6475; margin: 2px 0; }
+  #frame { width: 100%; height: calc(100vh - 40px); min-height: 1000px; border: 1px solid #d6dae2; background: #fff; display: block; }
+</style>
+</head>
+<body>
+<h1>XAUUSD 2022 รายสัปดาห์: TR-5 C-ONLY และ TR-7 (v8)</h1>
+<div class="sub">
+  Exness XAUUSD M5, broker time · 1 หน้า = 1 สัปดาห์ (จันทร์–ศุกร์) บนกราฟ M5 ต่อเนื่อง · ดูได้ 2 แบบ: ทั้งสัปดาห์พอดีหน้า หรือเลื่อนแนวนอน ·
+  เส้น SMA5 – SMA240 (เลือกแสดงได้) + BB(20,2) · คลิกกราฟเพื่อเปิดหน้าต่าง M1 เหมือนเดิม.<br>
+  <b>TR-5 C-ONLY</b>: 2212 trades +77.40R (filled rows of trades_v2c_C-ONLY.csv) · <b>TR-7</b> (C-ONLY case A ทั้งหมด + case B ที่สวน slope SMA200 4 ชม., ที่ +2R ปิด 30% แล้วย้าย SL ไป +0.5R): 1845 trades +147.32R (trades_2022_TR7.csv, exported from FM engine xau_tr7_2025h1.py 58bc0825 control2022 path).<br>
+  แถบสีด้านล่าง 3 กลุ่ม: กลุ่ม 1 crossover (SMA5/20, SMA30/60, SMA60/120) · กลุ่ม 2 alignment (5-10-15-20, 30-60-90-120, 60-120-180-240) ·
+  กลุ่ม 3 strips เดิม (MACD main, MACD signal, bbw/ATR14 vs MA10).
+</div>
+<table class="sum">
+<tr><th class="l">สัปดาห์ (จันทร์)</th><th class="l">ช่วง</th><th>TR-5 C-ONLY R (n)</th><th>TR-7 R (n)</th><th>รวม R</th><th></th></tr>
+<tr class="row" data-week="2022-01-31" tabindex="0"><td class="l"><b>2022-01-31</b></td><td class="l">2022-01-31 – 2022-02-04</td><td class="neg">-12.98 <span class="n">(46)</span></td><td class="neg">-10.80 <span class="n">(39)</span></td><td class="neg"><b>-23.78</b></td><td><a href="./week_2022-01-31.html" target="_blank" rel="noopener">เปิดเต็มหน้า</a></td></tr>
+<tr class="row" data-week="2022-02-07" tabindex="0"><td class="l"><b>2022-02-07</b></td><td class="l">2022-02-07 – 2022-02-11</td><td class="pos">+3.62 <span class="n">(46)</span></td><td class="pos">+6.85 <span class="n">(37)</span></td><td class="pos"><b>+10.46</b></td><td><a href="./week_2022-02-07.html" target="_blank" rel="noopener">เปิดเต็มหน้า</a></td></tr>
+<tr class="row" data-week="2022-02-14" tabindex="0"><td class="l"><b>2022-02-14</b></td><td class="l">2022-02-14 – 2022-02-18</td><td class="pos">+12.06 <span class="n">(43)</span></td><td class="pos">+9.06 <span class="n">(36)</span></td><td class="pos"><b>+21.12</b></td><td><a href="./week_2022-02-14.html" target="_blank" rel="noopener">เปิดเต็มหน้า</a></td></tr>
+<tr class="row" data-week="2022-02-21" tabindex="0"><td class="l"><b>2022-02-21</b></td><td class="l">2022-02-21 – 2022-02-25</td><td class="pos">+22.55 <span class="n">(38)</span></td><td class="pos">+33.51 <span class="n">(34)</span></td><td class="pos"><b>+56.07</b></td><td><a href="./week_2022-02-21.html" target="_blank" rel="noopener">เปิดเต็มหน้า</a></td></tr>
+<tr class="row" data-week="2022-02-28" tabindex="0"><td class="l"><b>2022-02-28</b></td><td class="l">2022-02-28 – 2022-03-04</td><td class="neg">-8.59 <span class="n">(39)</span></td><td class="neg">-13.09 <span class="n">(32)</span></td><td class="neg"><b>-21.68</b></td><td><a href="./week_2022-02-28.html" target="_blank" rel="noopener">เปิดเต็มหน้า</a></td></tr>
+</table>
+<div class="note">คลิกแถวหรือปุ่มด้านล่างเพื่อเปิดกราฟของสัปดาห์นั้นในหน้านี้</div>
+<div class="tabs" id="tabs"><button type="button" class="tab" data-week="2022-01-31">2022-01-31</button><button type="button" class="tab" data-week="2022-02-07">2022-02-07</button><button type="button" class="tab" data-week="2022-02-14">2022-02-14</button><button type="button" class="tab" data-week="2022-02-21">2022-02-21</button><button type="button" class="tab" data-week="2022-02-28">2022-02-28</button></div>
+<iframe id="frame" title="week chart" src="./week_2022-01-31.html"></iframe>
+<script>
+(function () {
+  const WEEKS = ["2022-01-31", "2022-02-07", "2022-02-14", "2022-02-21", "2022-02-28"];
+  const frame = document.getElementById("frame");
+  function show(wk, push) {
+    if (WEEKS.indexOf(wk) < 0) wk = WEEKS[0];
+    const src = "./week_" + wk + ".html";
+    if (frame.getAttribute("src") !== src) frame.setAttribute("src", src);
+    document.querySelectorAll("[data-week]").forEach(function (el) {
+      el.classList.toggle("sel", el.getAttribute("data-week") === wk);
+    });
+    if (push && location.hash !== "#" + wk) history.replaceState(null, "", "#" + wk);
+  }
+  document.querySelectorAll("[data-week]").forEach(function (el) {
+    el.addEventListener("click", function (ev) {
+      if (ev.target.tagName === "A") return;
+      show(el.getAttribute("data-week"), true);
+      frame.scrollIntoView({ behavior: "smooth", block: "start" });
+    });
+    el.addEventListener("keydown", function (ev) { if (ev.key === "Enter") el.click(); });
+  });
+  window.addEventListener("hashchange", function () { show(location.hash.slice(1), false); });
+  show(location.hash.slice(1), false);
+})();
+</script>
+</body>
+</html>
